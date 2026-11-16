@@ -1,7 +1,7 @@
 # Digest Status
 
 **Status:** SENT ✓
-**Run date:** 2026-11-09 (weekly scheduled run)
+**Run date:** 2026-11-16 (weekly scheduled run)
 **Mode:** full cycle with fresh data
 **Data source:** live Apify pull (incremental, merged into full history)
 

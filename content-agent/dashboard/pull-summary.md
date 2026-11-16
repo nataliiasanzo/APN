@@ -1,12 +1,12 @@
-# Data pull — 2026-11-09
+# Data pull — 2026-11-16
 
-**Status: SUCCESS ✓** (seventh consecutive clean pull)
+**Status: SUCCESS ✓** (eighth consecutive clean pull)
 
-Console summary of `node scripts/pull-data.js` (incremental: last 60 posts merged into 1109 cached):
+Console summary of `node scripts/pull-data.js` (incremental: last 60 posts merged into 1119 cached):
 
 ```
-@all.purpose.nutrition — 64,558 followers, 2,277 posts (1119 analyzed)
-Total views across history: 11,802,012 | avg engagement: 0.33%
+@all.purpose.nutrition — 64,653 followers, 2,291 posts (1133 analyzed)
+Total views across history: 11,830,955 | avg engagement: 0.33%
 
 TOP 10 POSTS OF ALL TIME (by views):
  1. 4,803,268 views | 4,587 likes | 2025-05-17 | Which stage of Hashimoto's are you in?👇
@@ -21,10 +21,10 @@ TOP 10 POSTS OF ALL TIME (by views):
 10. 78,714 views | 1,676 likes | 2026-07-07 | Ten supplements for Hashimoto's that actually earn their spot.
 
 Competitors:
-  @palomahealth: 25,147 followers — top recent: 6,248 views | Trying to get your thyroid in check? 🦋 Here are 4 things that actually make a difference👇
-  @thyroidnation: 122,703 followers — top recent: 319,239 views | Beyond weight management, GLP-1 medications are showing significant potential in reducing inflammation, paving the way f
-  @izabellawentzpharmd: 250,065 followers — top recent: 47,050 views | Am I right?
-  @lisha_thyroid_rd: 106,155 followers — top recent: 406,773 views | How many of these are you? 👀
+  @palomahealth: 25,136 followers — top recent: 6,249 views | Trying to get your thyroid in check? 🦋 Here are 4 things that actually make a difference👇
+  @thyroidnation: 123,222 followers — top recent: 346,761 views | Beyond weight management, GLP-1 medications are showing significant potential in reducing inflammation, paving the way f
+  @izabellawentzpharmd: 250,981 followers — top recent: 80,597 views | 🧂 Did you know that adding iodine to table salt was followed by an increase in Hashimoto's?
+  @lisha_thyroid_rd: 106,334 followers — top recent: 411,745 views | How many of these are you? 👀
 ```
 
-Week over week: +91 followers (64,467 → 64,558), 10 new posts analyzed. The GLP-1 trend keeps running: @thyroidnation's GLP-1/inflammation post is now at 319K views (+46K this week) and has carried them past 122K followers.
+Week over week: +95 followers (64,558 → 64,653), 14 new posts analyzed. The GLP-1 trend is still running (@thyroidnation's post now 347K views), and @izabellawentzpharmd is getting traction with an iodine/table-salt history angle (81K views).
