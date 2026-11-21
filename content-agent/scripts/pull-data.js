@@ -132,6 +132,13 @@ function slimPost(p) {
   const byCode = new Map();
   for (const p of cached?.allPosts || []) if (p.shortCode) byCode.set(p.shortCode, p);
   for (const p of freshSlim) if (p.shortCode) byCode.set(p.shortCode, p);
+  // posts the scraper cannot see (age-restricted etc.) — owner-maintained, always win
+  const manualPath = path.join(ROOT, "dashboard", "manual-posts.json");
+  if (fs.existsSync(manualPath)) {
+    for (const p of JSON.parse(fs.readFileSync(manualPath, "utf8"))) {
+      byCode.set(p.shortCode, { ...(byCode.get(p.shortCode) || {}), ...p });
+    }
+  }
   const slimRank = (p) => p.views ?? p.likes ?? 0;
   const mine = [...byCode.values()].sort((a, b) => slimRank(b) - slimRank(a));
   const totalViews = mine.reduce((s, p) => s + (p.views || 0), 0);
