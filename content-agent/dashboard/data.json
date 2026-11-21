@@ -11,13 +11,29 @@
   },
   "stats": {
     "followers": 64653,
-    "postsAnalyzed": 1133,
-    "totalViews": 11830955,
-    "totalLikes": 207688,
-    "totalComments": 33478,
-    "avgEngagementRatePct": 0.33
+    "postsAnalyzed": 1134,
+    "totalViews": 22230955,
+    "totalLikes": 215152,
+    "totalComments": 35522,
+    "avgEngagementRatePct": 0.34
   },
   "topPosts": [
+    {
+      "owner": "all.purpose.nutrition",
+      "shortCode": "DIl1isBOCet",
+      "url": "https://www.instagram.com/p/DIl1isBOCet/",
+      "type": "Video",
+      "productType": "clips",
+      "caption": "6 things I did immediately after being diagnosed with Hashimoto’s (that most people don’t talk about):",
+      "hook": "6 things I did immediately after being diagnosed with Hashimoto’s (that most people don’t talk about)",
+      "views": 10400000,
+      "likes": 7464,
+      "comments": 2044,
+      "timestamp": "2025-04-18T14:25:36.000Z",
+      "displayUrl": null,
+      "manual": true,
+      "viewsSource": "owner-reported (Instagram insights, 2026-11-21); post is age-restricted so scrapers get no play count"
+    },
     {
       "owner": "all.purpose.nutrition",
       "shortCode": "DJwt-SEuHM6",
@@ -703,23 +719,25 @@
       "comments": 51,
       "timestamp": "2022-10-26T13:26:41.000Z",
       "displayUrl": "https://scontent-gmp1-1.cdninstagram.com/v/t51.71878-15/497852166_1129228315890156_5412745777999837199_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&ig_cache_key=Mjk1NzU3Nzc3NDE3ODY5NzM4MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=BPfMvBS60qwQ7kNvwHccSbZ&_nc_oc=AdpisPLsu25jhOx7GRKA3hR-IYKHk2HHOD-kL_hi-4Dy32W3kB9iuznwW9Qjyr7RNHs&_nc_ad=z-m&_nc_cid=1753&_nc_zt=23&_nc_ht=scontent-gmp1-1.cdninstagram.com&_nc_gid=NISQbCRGS6lRPtgOPwbwLA&_nc_ss=7a22e&oh=00_AQHNvSD5Znavrs_86o2gWof_IwxdZl_n0tXhqYKLyfefZg&oe=6A96535C"
-    },
-    {
-      "owner": "all.purpose.nutrition",
-      "shortCode": "CkTelL0gcbK",
-      "url": "https://www.instagram.com/p/CkTelL0gcbK/",
-      "type": "Video",
-      "productType": "clips",
-      "caption": "I have been waiting for this baby for 9 months 😁\n\nThe Ferrari dealership in Nashville @phofnash  finally opened, and I was the FIRST one to get a brand-new Ferrari Portofino M 🎉\n\nI’m so excited and happy to enjoy this beauty ❤️",
-      "hook": "I have been waiting for this baby for 9 months 😁",
-      "views": 20458,
-      "likes": 234,
-      "comments": 37,
-      "timestamp": "2022-10-29T16:28:44.000Z",
-      "displayUrl": "https://scontent-lhr6-2.cdninstagram.com/v/t51.71878-15/501058658_4047681695512169_6260462306412085470_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&ig_cache_key=Mjk1OTg0Mzg3NjgyMDYwMDUyMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=VwpBn44yVhEQ7kNvwFzHU3Q&_nc_oc=AdpTSga6Kr6QUK0LsAuriMBRQ2vJp16FrJvY63bezUDCxXVpkHpJeyOqHHJyo69_SHY&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&_nc_gid=WD7fzkOkPgjj2ywBsv89ZA&_nc_ss=7a22e&oh=00_AQHzwAUYKBy9EBsadl2jz9dGX1UQkw_Rg505PYcuM2xa9A&oe=6A965983"
     }
   ],
   "allPosts": [
+    {
+      "owner": "all.purpose.nutrition",
+      "shortCode": "DIl1isBOCet",
+      "url": "https://www.instagram.com/p/DIl1isBOCet/",
+      "type": "Video",
+      "productType": "clips",
+      "caption": "6 things I did immediately after being diagnosed with Hashimoto’s (that most people don’t talk about):",
+      "hook": "6 things I did immediately after being diagnosed with Hashimoto’s (that most people don’t talk about)",
+      "views": 10400000,
+      "likes": 7464,
+      "comments": 2044,
+      "timestamp": "2025-04-18T14:25:36.000Z",
+      "displayUrl": null,
+      "manual": true,
+      "viewsSource": "owner-reported (Instagram insights, 2026-11-21); post is age-restricted so scrapers get no play count"
+    },
     {
       "owner": "all.purpose.nutrition",
       "shortCode": "DJwt-SEuHM6",

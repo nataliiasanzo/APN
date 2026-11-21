@@ -73,6 +73,28 @@ async function runActor(label, input) {
   return items;
 }
 
+// Posts the scraper cannot see (e.g. age-restricted ones return error: "restricted_page"
+// with no play count), carried with owner-reported numbers from Instagram insights.
+// Always merged into the history; a real scrape of the same shortCode wins if it ever succeeds.
+const MANUAL_POSTS = [
+  {
+    owner: ME,
+    shortCode: "DIl1isBOCet",
+    url: "https://www.instagram.com/p/DIl1isBOCet/",
+    type: "Video",
+    productType: "clips",
+    caption: "6 things I did immediately after being diagnosed with Hashimoto’s (that most people don’t talk about):",
+    hook: "6 things I did immediately after being diagnosed with Hashimoto’s (that most people don’t talk about)",
+    views: 10400000,
+    likes: 7464,
+    comments: 2044,
+    timestamp: "2025-04-18T14:25:36.000Z",
+    displayUrl: null,
+    manual: true,
+    viewsSource: "owner-reported (Instagram insights, 2026-11-21); post is age-restricted so scrapers get no play count",
+  },
+];
+
 // views for videos/reels; images have none, so likes carry their rank
 const viewsOf = (p) => p.videoPlayCount ?? p.videoViewCount ?? null;
 const rankKey = (p) => viewsOf(p) ?? p.likesCount ?? 0;
@@ -128,9 +150,12 @@ function slimPost(p) {
   if (!me) throw new Error(`Profile details for ${ME} missing — got: ${Object.keys(profiles).join(", ")}`);
 
   const freshSlim = myPosts.filter((p) => !p.error).map(slimPost);
-  // fresh metrics win; cached posts fill in the older history
+  // fresh metrics win; cached posts fill in the older history; manual posts
+  // (unscrapeable, owner-reported) override stale cached copies of themselves
+  // but lose to a real scrape of the same shortCode
   const byCode = new Map();
   for (const p of cached?.allPosts || []) if (p.shortCode) byCode.set(p.shortCode, p);
+  for (const p of MANUAL_POSTS) byCode.set(p.shortCode, p);
   for (const p of freshSlim) if (p.shortCode) byCode.set(p.shortCode, p);
   const slimRank = (p) => p.views ?? p.likes ?? 0;
   const mine = [...byCode.values()].sort((a, b) => slimRank(b) - slimRank(a));
