@@ -135,3 +135,22 @@
 }
 ```
 
+## Update (2026-11-21, later): the 10.4M Reel identified — DIl1isBOCet
+
+Nataliia confirmed the 10.4M-view Reel is https://www.instagram.com/p/DIl1isBOCet/ ("6 things I did immediately after being diagnosed with Hashimoto's…", posted 2025-04-18).
+
+**Why it never shows up in our data:** Instagram serves this post as **age-restricted** to anonymous/logged-out viewers. Two direct scrapes (both the `/p/` and `/reel/` URL forms) returned `error: "restricted_page"` — "This content is age-restricted based on your age or account settings" — with only partial public metadata and **no play count**. This also explains why the post is missing from the stored `allPosts` history (which has neighbors on 2025-04-17 and 2025-04-20 but skips 2025-04-18): the full-history scrapes hit the same wall and silently drop it.
+
+**What the public metadata does confirm** (from the restricted-page fallback):
+
+```json
+{
+  "shortCode": "DIl1isBOCet",
+  "posted": "2025-04-18",
+  "likes": 7464,
+  "comments": 2044,
+  "viewCount": "unavailable to anonymous scrapers (age-restricted)"
+}
+```
+
+**Implication:** the 10.4M figure can only come from the owner's in-app insights; no scraper field will ever reconcile it. The dashboard's "top post" (DJwt-SEuHM6 at 4.8M) is therefore the top *scrapeable* post, not the true top post. If we want DIl1isBOCet ranked correctly, it has to be added to `data.json` manually with an owner-reported view count, flagged as such.
