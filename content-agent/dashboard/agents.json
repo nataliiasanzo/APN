@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-21T23:49:55.366Z",
-  "dataGeneratedAt": "2026-11-16T13:14:16.642Z",
+  "generatedAt": "2026-11-23T13:14:20.444Z",
+  "dataGeneratedAt": "2026-11-23T13:14:20.336Z",
   "ideator": {
     "name": "Ideator",
-    "headline": "5 ideas scouted from real winners",
+    "headline": "6 ideas scouted from real winners",
     "metrics": [
       {
         "label": "Ideas ready",
-        "value": "5"
+        "value": "6"
       },
       {
         "label": "From competitors",
@@ -15,33 +15,40 @@
       },
       {
         "label": "Biggest source",
-        "value": "411.7K views"
+        "value": "414.6K views"
       }
     ],
     "ideas": [
       {
         "title": "Your take on the Hashimoto's diet",
         "topic": "the Hashimoto's diet",
-        "source": "@lisha_thyroid_rd — 411.7K views: \"How many of these are you?\"",
+        "source": "@lisha_thyroid_rd — 414.6K views: \"How many of these are you?\"",
         "sourceUrl": "https://www.instagram.com/p/DdraI5apBdU/",
         "angle": "The RD's honest take — what this gets right, what it skips, and the one thing that actually moves labs."
       },
       {
         "title": "Your take on GLP-1s and your thyroid",
         "topic": "GLP-1s and your thyroid",
-        "source": "@thyroidnation — 346.8K views: \"Beyond weight management, GLP-1 medications are showing significant po\"",
-        "sourceUrl": "https://www.instagram.com/p/DesKu1QD4Ze/",
+        "source": "@thyroidnation — 153.2K views: \"Inflammation drives so much of the chronic disease burden.. Ans I want\"",
+        "sourceUrl": "https://www.instagram.com/p/De-oXxzDLTP/",
         "angle": "Same topic, Hashimoto's-specific: why generic thyroid advice lands differently when you have autoimmune disease."
       },
       {
         "title": "Your take on cortisol and your thyroid",
         "topic": "cortisol and your thyroid",
-        "source": "@lisha_thyroid_rd — 122.1K views: \"calm the inflammation\"",
+        "source": "@lisha_thyroid_rd — 123.8K views: \"calm the inflammation\"",
         "sourceUrl": "https://www.instagram.com/p/Dd6rO0uuhlS/",
+        "angle": "Myth-bust it: open by agreeing, then flip one assumption your audience didn't know to question."
+      },
+      {
+        "title": "Your take on thyroid labs",
+        "topic": "thyroid labs",
+        "source": "@lisha_thyroid_rd — 119.2K views: \"The reasons\"",
+        "sourceUrl": "https://www.instagram.com/p/DdmhPW3p_0d/",
         "angle": "Turn it into a self-ID question (your 4.8M-view format): make the viewer find themselves in stage 1–2–3."
       },
       {
-        "title": "Sequel to your #1: \"6 things I did immediately after being diagnosed with Hashimoto's…\"",
+        "title": "Sequel to your #1: \"6 things I did immediately after being diagnosed with Hashimoto’s (tha\"",
         "topic": "the stages of Hashimoto's",
         "source": "@all.purpose.nutrition — 10.4M views (your all-time top)",
         "sourceUrl": "https://www.instagram.com/p/DIl1isBOCet/",
@@ -138,43 +145,43 @@
     "calendar": [
       {
         "day": "Tuesday",
-        "date": "2026-11-17",
+        "date": "2026-11-24",
         "format": "Reel",
         "item": "Your take on the Hashimoto's diet"
       },
       {
         "day": "Wednesday",
-        "date": "2026-11-18",
+        "date": "2026-11-25",
         "format": "Story poll",
         "item": "Poll: 'What's your biggest Hashimoto's frustration right now?' (feeds next week's Ideator)"
       },
       {
         "day": "Thursday",
-        "date": "2026-11-19",
+        "date": "2026-11-26",
         "format": "Carousel",
         "item": "Your take on GLP-1s and your thyroid"
       },
       {
         "day": "Friday",
-        "date": "2026-11-20",
+        "date": "2026-11-27",
         "format": "Reel",
         "item": "Your take on cortisol and your thyroid"
       },
       {
         "day": "Saturday",
-        "date": "2026-11-21",
+        "date": "2026-11-28",
         "format": "Quote card",
         "item": "Pull the strongest line from this week's top comment"
       },
       {
         "day": "Sunday",
-        "date": "2026-11-22",
+        "date": "2026-11-29",
         "format": "Story Q&A",
         "item": "Answer 3 DMs publicly (anonymized) — DM Manager picks them"
       },
       {
         "day": "Monday",
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "format": "Repost",
         "item": "Re-share your evergreen #1 (10.4M views) to Stories"
       }
@@ -182,32 +189,32 @@
   },
   "analyst": {
     "name": "Analyst",
-    "headline": "76.8K views in the last 30 days",
+    "headline": "112.6K views in the last 30 days",
     "metrics": [
       {
         "label": "Views, last 30d",
-        "value": "76.8K"
+        "value": "112.6K"
       },
       {
         "label": "vs prior 30d",
-        "value": "-33%"
+        "value": "+47%"
       },
       {
         "label": "Posts, last 30d",
-        "value": "50"
+        "value": "53"
       }
     ],
     "insights": [
-      "Reels average 35.2K views across 631 posts — video is your reach engine; carousels average 138 likes and do their work in saves, not views.",
-      "Your last 20 posts average 3.5K views with 64.7K followers — @palomahealth averages 2.4K, @thyroidnation averages 57.1K, @izabellawentzpharmd averages 28.4K, @lisha_thyroid_rd averages 55.3K.",
-      "Last 30 days: 50 posts, 76.8K views (-33% vs the 30 days before).",
-      "Your #1 post of all time (10.4M views) is a self-identification question — \"6 things I did immediately after being diagnosed with Hashimoto's…\". That format is repeatable."
+      "Reels average 34.8K views across 640 posts — video is your reach engine; carousels average 137 likes and do their work in saves, not views.",
+      "Your last 20 posts average 3.7K views with 64.7K followers — @palomahealth averages 2.4K, @thyroidnation averages 33.2K, @izabellawentzpharmd averages 20.2K, @lisha_thyroid_rd averages 54.1K.",
+      "Last 30 days: 53 posts, 112.6K views (+47% vs the 30 days before).",
+      "Your #1 post of all time (10.4M views) is a self-identification question — \"6 things I did immediately after being diagnosed with Hashimoto’s (that most people don’t talk about)\". That format is repeatable."
     ],
     "benchmarks": [
       {
         "username": "palomahealth",
-        "followers": 25136,
-        "avgRecentViews": 2425.6,
+        "followers": 25125,
+        "avgRecentViews": 2427.2,
         "topRecent": {
           "owner": "palomahealth",
           "shortCode": "DKvRDbYqiW8",
@@ -220,51 +227,51 @@
           "likes": 20,
           "comments": 0,
           "timestamp": "2025-06-10T23:22:37.000Z",
-          "displayUrl": "https://instagram.fblq4-1.fna.fbcdn.net/v/t51.75761-15/503415311_18152858242374852_2285341041976768915_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=MzY1MjIxMjgyNTE3NDcxMzc4ODE4MTUyODU4MjM2Mzc0ODUy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=iubzRTq6PwkQ7kNvwFOomQi&_nc_oc=AdpNHwa6NE0a3-AllDn0vmDoxS9OFqfr_8HuJL5cssv29AxcNjZTLIcuEYzx9KBURjk&_nc_ad=z-m&_nc_cid=1093&_nc_zt=23&_nc_ht=instagram.fblq4-1.fna&_nc_gid=JQ8mWbqRhM_lxCl879WzWA&_nc_ss=7a20f&_nc_ct=RQosPBUIFQQlBAAAAA&oh=00_AQQ5Be8hdcMK4Ym6uwNNuALpDkP3kzk58BW8SzfZOUtcVw&oe=6B00E306"
+          "displayUrl": "https://scontent-cdg4-3.cdninstagram.com/v/t51.75761-15/503415311_18152858242374852_2285341041976768915_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=MzY1MjIxMjgyNTE3NDcxMzc4ODE4MTUyODU4MjM2Mzc0ODUy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=97JB6F63xiAQ7kNvwHqQAwH&_nc_oc=Adr64jAiXkdOhNwEEZUuV2Rxn6VBHDD3toinb5o5J35lZkXt3LMMkaETBQngfGzNWwQ&_nc_zt=23&_nc_ht=scontent-cdg4-3.cdninstagram.com&_nc_gid=LJEY_yvaNaloWSKUs24IYA&_nc_ss=70980&_nc_ct=RQosPBUIFQQlBAAAAA&oh=00_AQQQjfd6cImlYeuhWUkOKKuv0RGxbZdgE43rKx77HPQ9rw&oe=6B0A1D86"
         }
       },
       {
         "username": "thyroidnation",
-        "followers": 123222,
-        "avgRecentViews": 57127.5,
+        "followers": 123499,
+        "avgRecentViews": 33242.71428571428,
         "topRecent": {
           "owner": "thyroidnation",
-          "shortCode": "DesKu1QD4Ze",
-          "url": "https://www.instagram.com/p/DesKu1QD4Ze/",
+          "shortCode": "De-oXxzDLTP",
+          "url": "https://www.instagram.com/p/De-oXxzDLTP/",
           "type": "Video",
           "productType": "clips",
-          "caption": "Beyond weight management, GLP-1 medications are showing significant potential in reducing inflammation, paving the way for wider health improvements. #GLP1 #longevity # antiaging #semaglutide #GLP",
-          "hook": "Beyond weight management, GLP-1 medications are showing significant potential in reducing inflammation, paving the way f",
-          "views": 346761,
-          "likes": 5689,
-          "comments": 412,
-          "timestamp": "2026-10-19T20:57:21.000Z",
-          "displayUrl": "https://scontent-dus1-1.cdninstagram.com/v/t51.71878-15/857011414_1643988427089440_1444199555551869190_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDAxMTYyODU2NjgxOTA3OTc3NDE4NjMxNjk2MDM2MDM2NzQ5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=csC2Brc1140Q7kNvwFbjdry&_nc_oc=Adq3-Z9H3kZ5qHYPxDIbAeGuHlMyvZ_5VwnAyqjAXljFqeImCSs0sSJaeLEhifmL-qk&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_gid=vVrxICjHQ-crox9jFIKHWA&_nc_ss=7a20f&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQRXCldsi1hJvr-UDzWkAA8oE1DZ5Z9fCtrJMatwCqFziQ&oe=6B00EBC3"
+          "caption": "Inflammation drives so much of the chronic disease burden.. Ans I want to be honest with you,, GLP1s lower inflammation like nothing I've ever seen. #GLP1 #Longevity #GLP #antiaging #semaglutide",
+          "hook": "Inflammation drives so much of the chronic disease burden.. Ans I want to be honest with you,, GLP1s lower inflammation ",
+          "views": 153178,
+          "likes": 3053,
+          "comments": 126,
+          "timestamp": "2026-10-27T01:03:03.000Z",
+          "displayUrl": "https://instagram.flhr1-2.fna.fbcdn.net/v/t51.71878-15/867611424_1759269581801159_5573820172950602507_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAxNjgyNTQ3MzUzOTI5MDMxOTE4NjM0MTQ0OTEyMDM2NzQ5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=BCwrq9P1c9kQ7kNvwESajkj&_nc_oc=Adpgxu0fOU8JACjA8fT-BPC37SLC0kSChGxY8nrtR7sYwDdcI0EoFXQpDCwXuS3UmwA&_nc_zt=23&_nc_ht=instagram.flhr1-2.fna&_nc_gid=dziMdlnAAEuwouAZkljtnA&_nc_ss=70980&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQTwNzJBtXOgoP5tL6jcAG4598bVKMqXzJeVHjLaus-I0Q&oe=6B09F7D6"
         }
       },
       {
         "username": "izabellawentzpharmd",
-        "followers": 250981,
-        "avgRecentViews": 28422.125,
+        "followers": 252866,
+        "avgRecentViews": 20173.75,
         "topRecent": {
           "owner": "izabellawentzpharmd",
-          "shortCode": "DfkkuU2J28v",
-          "url": "https://www.instagram.com/p/DfkkuU2J28v/",
+          "shortCode": "Df2GIbpBNcq",
+          "url": "https://www.instagram.com/p/Df2GIbpBNcq/",
           "type": "Video",
           "productType": "clips",
-          "caption": "🧂 Did you know that adding iodine to table salt was followed by an increase in Hashimoto’s?\n\nIodine is essential for making thyroid hormones, and iodizing salt was a major public health success in preventing iodine deficiency and goiter.\n\nBut here’s the part most people don’t know…\n\nResearch has fo",
-          "hook": "🧂 Did you know that adding iodine to table salt was followed by an increase in Hashimoto’s?",
-          "views": 80597,
-          "likes": 379,
-          "comments": 78,
-          "timestamp": "2026-11-10T18:42:24.000Z",
-          "displayUrl": "https://scontent-fco2-1.cdninstagram.com/v/t15.5256-10/896053946_1048771771556511_4124894817187487209_n.jpg?stp=dst-jpegr_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNzUwNTQ3OTkyOTc4NjE1OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5oZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=36MrBjsd3b0Q7kNvwEBucpt&_nc_oc=Ado-ZJ6aDWx2ao0lnI63jL8Iy7zdDeKjQ8RArZA0Zgp_V7GpT7sUu9Qs2BsIuiCOPLRR8S9uWhMByk1U5GrokCst&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&se=-1&_nc_ht=scontent-fco2-1.cdninstagram.com&_nc_gid=B07njKoGq_dwfqTAJrC_NA&_nc_ss=7a20f&_nc_ct=RQosPBUIFQolAgAAAA&oh=00_AQQByV2kmySXGLV6czBzFFxs6eiDNWTxo51KcNLzCQw-Nw&oe=6B00C61D"
+          "caption": "Follow @izabellawentzpharmd for approachable Hashimoto’s education, symptom insights, and the questions I wish more patients knew to ask.\n\nComment STARTNOW and I’ll send you my free Hashimoto’s starter resources and the best place to begin. \n\nI’m a pharmacist with Hashimoto’s, and I teach women how ",
+          "hook": "Follow @izabellawentzpharmd for approachable Hashimoto’s education, symptom insights, and the questions I wish more pati",
+          "views": 55415,
+          "likes": 718,
+          "comments": 75,
+          "timestamp": "2026-11-17T14:00:05.000Z",
+          "displayUrl": "https://instagram.fwaw7-1.fna.fbcdn.net/v/t51.82787-15/903005636_18654115225053953_4080319364599454803_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMjQzNzQ4NDA3MDk1MDY5ODE4NjU0MTE1MjIyMDUzOTUz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=d5AZyTQ9AasQ7kNvwH-C7xH&_nc_oc=AdoJlc98m1pPspFgi6abfTn93uzxeSmMjCEI81o6t9rzc34w56poU5VphPhW0PA6M88&_nc_zt=23&_nc_ht=instagram.fwaw7-1.fna&_nc_gid=nzFMpL-6HJ3Z1YjlgooLNw&_nc_ss=70980&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQTFY8A-FtyC-NpPR_U9KrmrvUq89HiK96fRE6UcGgtFVQ&oe=6B0A0A12"
         }
       },
       {
         "username": "lisha_thyroid_rd",
-        "followers": 106334,
-        "avgRecentViews": 55314.055555555555,
+        "followers": 106625,
+        "avgRecentViews": 54075.35,
         "topRecent": {
           "owner": "lisha_thyroid_rd",
           "shortCode": "DdraI5apBdU",
@@ -273,11 +280,11 @@
           "productType": "clips",
           "caption": "How many of these are you? 👀\n\nFollow along for more Hashimoto’s & thyroid education from a Dietitian, practitioner, and fellow Hashimoto's patient 🦋\n.\n.\n.\n.\n.\n#Hashimotos \n#hypothyroidism \n#autoimmunedisease \n#hormonehealth\n#thyroid",
           "hook": "How many of these are you? 👀",
-          "views": 411745,
-          "likes": 6361,
-          "comments": 304,
+          "views": 414641,
+          "likes": 6421,
+          "comments": 308,
           "timestamp": "2026-09-24T17:23:51.000Z",
-          "displayUrl": "https://instagram.fbri2-1.fna.fbcdn.net/v/t15.5256-10/825056536_1496575312291332_6397101471327202643_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=Mzk5MzQwMDQ1NTIwOTQyNDcyNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=xZehw5jyYM4Q7kNvwGWF40D&_nc_oc=Ado06zbiYMbC_0huUmtz-EUkrobUjsNGRpaTgH4NAg9c058bjiYv4F4fv3FXrMASP7E&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fbri2-1.fna&_nc_gid=OgQ6jPDkk3zRiuoUl4M1mw&_nc_ss=7a20f&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQRMJ0xhbBN_Bm7KuIU58bdeAv9RMz1oMGk6uzVMmgqEsA&oe=6B00CAB2"
+          "displayUrl": "https://scontent-lga3-1.cdninstagram.com/v/t15.5256-10/825056536_1496575312291332_6397101471327202643_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=Mzk5MzQwMDQ1NTIwOTQyNDcyNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=Cyqa_wPzXlQQ7kNvwE_2RFm&_nc_oc=AdphcmL4m_PC6bH_i0-7nUscTSwHBWm-ygIsLrsrbVbvfFcV0XF_zg_xiKZzco4UlIU&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=MYBnQy3XwklpFwofKvPgsQ&_nc_ss=70a8c&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQQd7yP5PMDlZAHUy5BGzVtuQPgd4S57NIkdmi7XZyLfGw&oe=6B0A0532"
         }
       }
     ]
